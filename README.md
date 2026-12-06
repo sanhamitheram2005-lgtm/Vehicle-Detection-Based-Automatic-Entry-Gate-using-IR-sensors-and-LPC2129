@@ -43,7 +43,7 @@ The system maintains the number of vehicles inside the parking area and displays
 | LCD Enable | P0.9 |
 | Red LED | P0.10 |
 | Green LED | P0.11 |
-| Buzzer | P0.12 |
+| Buzzer | P0.17 |
 | Entry IR Sensor | P0.14 |
 | Exit IR Sensor | P0.15 |
 | Servo Motor (PWM5) | P0.21 |
@@ -119,10 +119,10 @@ Vehicle-Detection-System/
 
 ## 👩‍💻 Author
 
-**Steffy Brishkila P**
+**Sanhamithera M**
 
 Embedded Systems Project
 
 ## 📜 License
 
-This project is developed for educational purposes and embedded systems learning.
+This project is developed for educational purpose practical learning in embedded systems.
